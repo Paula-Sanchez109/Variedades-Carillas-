@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+padding: 0;
+    font-family: "Poppins", serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+/*nav*/
+
+.navbar {
+    text-align: center;
+    background-color: #A67D52;
+    border-radius: 20px;
+    width: 900px;
+}
+
+.navbar a {
+    color: #ffff;
+    padding: 5px;
+    font-size: 22px;
+    font-family:  "Poppins light";
+    margin-left: 45px;
+}
+
+.Nav a {
+    align-items: center;}
+
+
+/*Carrusel*/
+
+h1{
+   
+    font-size: 40px;
+    font-family:  "Poppins light"; 
+}
+
+.carousel h2 {
+    color: #A67D52;
+    font-size: 25px;
+    margin-top: 10px;
+    
+}
+
+.carousel p {
+    font-family: "Poppins Regular";
+    font-size: 25px;
+    
+}
+
+
+.product-card img {
+    border-radius: 20px;
+}
+
+.product-card {
+    padding: 10px;
+}
+
+ /* Cambiar color de fondo del botón */
+ .carousel-control-prev,
+ .carousel-control-next {
+     background-color:#A67D52; /* Fondo semitransparente negro */
+     width: 50px;
+     height: 50px;
+     border-radius: 50%;
+   }
+    /* Cambiar color del ícono de flecha */
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        background-color: #A67D52; /* Cambia el color de la flecha */
+        border-radius: 50%;}
+
+
+.carousel-control-prev, .carousel-control-next  {
+    margin-top: 140px;
+    
+
+}
+
+/*Boton catalogo*/
+
+ .custom-button {
+    display: inline-block;
+    background-color: #000; 
+    color: #fff; 
+    padding: 15px 30px; 
+    font-size: 18px; 
+    font-family:"Poppins light" ;
+    font-weight: bold;
+    border: none; 
+    border-radius: 25px; 
+    text-align: center;
+    text-decoration: none; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); 
+    transition: all 0.3s ease; 
+    cursor: pointer;
+}
+
+/* Efecto al pasar el cursor */
+.custom-button:hover {
+    background-color: #444; 
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3); 
+}
+
+/* Icono dentro del botón */
+.custom-button i {
+    margin-left: 10px; 
+    font-size: 20px; 
+
+}
+
+
+/*footer*/
+
+footer {
+    background-color: black;
+    color: #ffff;
+    font-family: "Poppins light" ;
+}
+
+footer a{
+    color: #ffff;
+    
+}
+
+footer h2 {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+i {
+    margin-left: 30px;
+    color: #ffff;
+   
+}

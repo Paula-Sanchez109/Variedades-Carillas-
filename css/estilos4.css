@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+padding: 0;
+    font-family: "Poppins", serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+/*nav*/
+
+.navbar {
+    text-align: center;
+    background-color: #A67D52;
+    border-radius: 20px;
+    width: 900px;
+}
+
+.navbar a {
+    color: #ffff;
+    padding: 5px;
+    font-size: 22px;
+    font-family:  "Poppins light";
+    margin-left: 45px;
+}
+
+.Nav a {
+    align-items: center;}
+
+   
+    /*carrusel*/
+
+.carrusel-active h1{
+    font-size: 80px;
+    color: #393933;
+    font-family: "PT Serif";
+}
+
+.carrusel-active {
+    margin-top: 50px;
+}
+
+
+/*IMG*/
+img{
+    border-radius: 15px;
+}
+
+.texto1 {
+    font-size: 20px;
+    font-family: "Poppins Regular";
+    margin-top: 100px;
+}
+
+
+.card-title {
+    font-size: 50px;
+    font-family:"Poppins light";
+    color: #fff;
+    margin-top: 10px;
+ 
+    
+}
+
+.card-body{
+    background-color: #A67D52;
+    margin-top: 10px;
+    
+
+}
+
+.card img{
+    border-radius: 20px;
+}
+
+.card-body p {
+    font-size: 20px;
+    font-family: "Poppins Regular";
+    color: #fff;
+    padding: 20px;
+   
+    
+}
+.card{
+    border: none;
+    border-radius: 15px;
+}
+
+
+footer {
+    background-color: black;
+    color: #ffff;
+    font-family: "Poppins light" ;
+}
+
+footer a{
+    color: #ffff;
+    
+}
+
+footer h2 {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+i {
+    margin-left: 30px;
+}
+
+@media screen and (max-width:62rem){ /*992*/
+    .texto1 {font-size: 20px;
+    margin-top: 30px;}
+}
+
+
+@media screen and (max-width:48rem){ /*768*/
+    .texto1 {font-size: 15px;
+        margin-top: 20px;
+    text-align: center;}
+    }
+
+    
+
